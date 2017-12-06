@@ -16,3 +16,6 @@ Coding
 Courses:
 * https://www.cybrary.it/
 * https://www.udemy.com/ ($10-20 a course on sale)
+
+Splunk Training
+* http://www.learnsplunk.com/
