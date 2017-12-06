@@ -8,3 +8,11 @@ How to get started in Infosec:
 
 SANS Stuff:
 * https://tutorials.cyberaces.org/tutorials
+
+Coding
+* https://codecombat.com/
+* https://www.codecademy.com/
+
+Courses:
+* https://www.cybrary.it/
+* https://www.udemy.com/ ($10-20 a course on sale)
