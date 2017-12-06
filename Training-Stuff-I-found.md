@@ -8,6 +8,10 @@ How to get started in Infosec:
 
 SANS Stuff:
 * https://tutorials.cyberaces.org/tutorials
+* https://www.sans.org/security-resources/
+
+SANS Posters
+* SIFT/REMnux: https://digital-forensics.sans.org/media/Poster_SIFT_REMnux_2016_FINAL.pdf
 
 Coding
 * https://codecombat.com/
