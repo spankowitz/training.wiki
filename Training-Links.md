@@ -1,6 +1,8 @@
 Welcome to the training wiki!
 
 ***
+Application Security
+* https://www.owasp.org/index.php/Main_Page
 
 Coding
 * https://codecombat.com/
