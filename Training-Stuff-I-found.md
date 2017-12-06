@@ -52,6 +52,14 @@ Malware Analysis
 Threat Intel
 * https://www.anomali.com/blog/getting-started-with-open-source-cyber-threat-intelligence 
 * https://www.sans.org/summit-archives/file/summit-archive-1493741141.pdf 
+* Feeds:
+    * https://isc.sans.edu/threatfeed.html 
+    * https://otx.alienvault.com/ 
+    * https://exchange.xforce.ibmcloud.com/ 
+* Platforms
+    * http://www.misp-project.org/ 
+    * https://blogs.cisco.com/security/open-source-threat-intel-gosint 
+    * https://crits.github.io/ 
 
 Virtual Machines (VMs)
 * SIFT, Remnux, Kali... BlackArch, Backbox
