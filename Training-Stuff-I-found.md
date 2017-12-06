@@ -1,18 +1,5 @@
 Welcome to the training wiki!
 
-How to get started in Infosec:
-* https://gist.github.com/mubix/5737a066c8845d25721ec4bf3139fd31
-* https://breakingintocybersecurity.com/
-* https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
-
-
-SANS Stuff:
-* https://tutorials.cyberaces.org/tutorials
-* https://www.sans.org/security-resources/
-
-SANS Posters
-* SIFT/REMnux: https://digital-forensics.sans.org/media/Poster_SIFT_REMnux_2016_FINAL.pdf
-
 Coding
 * https://codecombat.com/
 * https://www.codecademy.com/
@@ -21,19 +8,55 @@ Courses:
 * https://www.cybrary.it/
 * https://www.udemy.com/ ($10-20 a course on sale)
 
+Hax
+* http://www.try2hack.lt/en/ 
+* https://hack.me/
+* https://google-gruyere.appspot.com/
+
+Hax Labs:
+* http://www.cis.syr.edu/~wedu/seed/ 
+* https://blog.cobaltstrike.com/2015/06/04/cobalt-strike-penetration-testing-labs-download/ 
+* https://pentesterlab.com/exercises/ 
+* https://1337red.wordpress.com/building-and-attacking-an-active-directory-lab-with-powershell/ 
+
+How to get started in Infosec:
+* https://gist.github.com/mubix/5737a066c8845d25721ec4bf3139fd31
+* https://breakingintocybersecurity.com/
+* https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
+
+Random
+* https://www.vulnhub.com/resources/
+
+SANS Stuff:
+* https://tutorials.cyberaces.org/tutorials
+* https://www.sans.org/security-resources/
+
+SANS Posters
+* SIFT/REMnux: https://digital-forensics.sans.org/media/Poster_SIFT_REMnux_2016_FINAL.pdf
+
 Splunk Training
 * http://www.learnsplunk.com/
 
 SNORT
 * http://resources.infosecinstitute.com/snort-rules-workshop-part-one/#gref
 
-Random
-* https://www.vulnhub.com/resources/
-
 Capture The Flag (CTF)
 * https://ctf365.com/
+* https://ctf.csaw.io/  (decent starter CTF with a variety of challenges)
+* https://ctftime.org/event/list/ 
 
-Hax
-* http://www.try2hack.lt/en/ 
-* https://hack.me/
-* https://google-gruyere.appspot.com/
+Malware Analysis
+* http://www.malware-traffic-analysis.net/ 
+* https://securedorg.github.io/ 
+
+Threat Intel
+* https://www.anomali.com/blog/getting-started-with-open-source-cyber-threat-intelligence 
+* https://www.sans.org/summit-archives/file/summit-archive-1493741141.pdf 
+
+Virtual Machines (VMs)
+* SIFT, Remnux, Kali... BlackArch, Backbox
+* https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide 
+* https://blog.christophetd.fr/malware-analysis-lab-with-virtualbox-inetsim-and-burp/ 
+* https://zeltser.com/build-malware-analysis-toolkit/ 
+* https://securityonion.net/ 
+
