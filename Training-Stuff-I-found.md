@@ -19,3 +19,6 @@ Courses:
 
 Splunk Training
 * http://www.learnsplunk.com/
+
+SNORT
+* http://resources.infosecinstitute.com/snort-rules-workshop-part-one/#gref
