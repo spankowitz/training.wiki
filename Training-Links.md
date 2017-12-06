@@ -1,5 +1,7 @@
 Welcome to the training wiki!
 
+***
+
 Coding
 * https://codecombat.com/
 * https://www.codecademy.com/
