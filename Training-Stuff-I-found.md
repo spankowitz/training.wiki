@@ -34,4 +34,6 @@ Capture The Flag (CTF)
 * https://ctf365.com/
 
 Hax
+* http://www.try2hack.lt/en/ 
 * https://hack.me/
+* https://google-gruyere.appspot.com/
