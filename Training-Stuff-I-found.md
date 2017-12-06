@@ -29,3 +29,9 @@ SNORT
 
 Random
 * https://www.vulnhub.com/resources/
+
+Capture The Flag (CTF)
+* https://ctf365.com/
+
+Hax
+* https://hack.me/
