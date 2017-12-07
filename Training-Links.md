@@ -18,7 +18,7 @@ Hax
 * https://google-gruyere.appspot.com/
 
 Hax Labs:
-* http://www.cis.syr.edu/~wedu/seed/ 
+* http://www.cis.syr.edu/~wedu/seed/ http://www.cis.syr.edu/~wedu/education/
 * https://blog.cobaltstrike.com/2015/06/04/cobalt-strike-penetration-testing-labs-download/ 
 * https://pentesterlab.com/exercises/ 
 * https://1337red.wordpress.com/building-and-attacking-an-active-directory-lab-with-powershell/ 
@@ -30,7 +30,7 @@ How to get started in Infosec:
 
 Random
 * https://www.vulnhub.com/resources/
-* http://www.cis.syr.edu/~wedu/education/
+* http://www.pbs.org/wgbh/nova/labs/lab/cyber/ (basic game)
 
 SANS Stuff:
 * https://tutorials.cyberaces.org/tutorials
