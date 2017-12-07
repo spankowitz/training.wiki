@@ -28,9 +28,12 @@ How to get started in Infosec:
 * https://breakingintocybersecurity.com/
 * https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
 
+Kids Stuff
+* https://code.org/learn
+* http://www.pbs.org/wgbh/nova/labs/lab/cyber/ (basic game)
+
 Random
 * https://www.vulnhub.com/resources/
-* http://www.pbs.org/wgbh/nova/labs/lab/cyber/ (basic game)
 
 SANS Stuff:
 * https://tutorials.cyberaces.org/tutorials
