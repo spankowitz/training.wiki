@@ -30,6 +30,7 @@ How to get started in Infosec:
 
 Random
 * https://www.vulnhub.com/resources/
+* http://www.cis.syr.edu/~wedu/education/
 
 SANS Stuff:
 * https://tutorials.cyberaces.org/tutorials
