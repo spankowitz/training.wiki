@@ -53,6 +53,11 @@ Kids Stuff
 * https://code.org/learn
 * http://www.pbs.org/wgbh/nova/labs/lab/cyber/ (basic game)
 
+Malware Analysis
+* http://www.malware-traffic-analysis.net/ 
+* https://securedorg.github.io/ 
+* https://malshare.com/index.php (register to get samples)
+
 Random
 * https://www.vulnhub.com/resources/
 
@@ -68,11 +73,6 @@ Splunk Training
 
 SNORT
 * http://resources.infosecinstitute.com/snort-rules-workshop-part-one/#gref
-
-
-Malware Analysis
-* http://www.malware-traffic-analysis.net/ 
-* https://securedorg.github.io/ 
 
 Threat Intel
 * https://www.anomali.com/blog/getting-started-with-open-source-cyber-threat-intelligence 
