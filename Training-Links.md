@@ -64,6 +64,7 @@ Random
 SANS Stuff:
 * https://tutorials.cyberaces.org/tutorials
 * https://www.sans.org/security-resources/
+* https://tisiphone.net/2015/08/18/giac-testing/ (how to take a GIAC test)
 
 SANS Posters
 * SIFT/REMnux: https://digital-forensics.sans.org/media/Poster_SIFT_REMnux_2016_FINAL.pdf
