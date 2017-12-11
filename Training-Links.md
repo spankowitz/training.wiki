@@ -70,6 +70,7 @@ SANS Stuff:
 
 SANS Posters
 * SIFT/REMnux: https://digital-forensics.sans.org/media/Poster_SIFT_REMnux_2016_FINAL.pdf
+* NMAP: https://blogs.sans.org/pen-testing/files/2013/10/NmapCheatSheetv1.1.pdf
 
 Splunk Training
 * http://www.learnsplunk.com/
