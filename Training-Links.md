@@ -62,6 +62,7 @@ Malware Analysis
 
 Networking
 * http://www.packettracernetwork.com/labs/packettracerlabs.html
+* https://ccnav6.com/
 
 Random
 * https://www.vulnhub.com/resources/
