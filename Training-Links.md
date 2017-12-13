@@ -60,6 +60,9 @@ Malware Analysis
 * https://securedorg.github.io/ 
 * https://malshare.com/index.php (register to get samples)
 
+Networking
+* http://www.packettracernetwork.com/labs/packettracerlabs.html
+
 Random
 * https://www.vulnhub.com/resources/
 
