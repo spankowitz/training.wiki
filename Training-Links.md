@@ -19,6 +19,7 @@ Capture The Flag (CTF)
 
 Coding
 * https://code.org/
+* https://codehs.com/
 * https://codecombat.com/
 * https://www.codecademy.com/
 
