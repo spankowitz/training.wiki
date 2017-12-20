@@ -33,7 +33,7 @@ Cyber Security Frameworks
 * https://www.nist.gov/cybersecurity-framework
 * https://www.cisecurity.org/controls/
 
-Hax Sites
+Hax Sites 
 * http://www.try2hack.lt/en/ 
 * https://hack.me/
 * http://overthewire.org/wargames/
@@ -41,6 +41,7 @@ Hax Sites
 * https://exploit-exercises.com
 * http://crackme.cenzic.com
 * http://vulnweb.com/
+* http://ir0nin.com/
 
 Hax Labs:
 * http://www.cis.syr.edu/~wedu/seed/ http://www.cis.syr.edu/~wedu/education/
