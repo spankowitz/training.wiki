@@ -96,6 +96,9 @@ Threat Intel
     * https://blogs.cisco.com/security/open-source-threat-intel-gosint 
     * https://crits.github.io/ 
 
+Security Awareness
+* https://securingthehuman.sans.org/resources/posters
+
 Virtual Machines (VMs)
 * SIFT, Remnux, Kali... BlackArch, Backbox
 * https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide 
