@@ -10,4 +10,5 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 ***
 
 ## Wiki Links
+* [CompTIA](https://github.com/spankowitz/training/wiki/CompTIA)
 * [Networking](https://github.com/spankowitz/training/wiki/Networking)
