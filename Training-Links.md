@@ -65,10 +65,6 @@ Welcome to the training wiki!
 * https://securedorg.github.io/ 
 * https://malshare.com/index.php (register to get samples)
 
-## Networking
-* http://www.packettracernetwork.com/labs/packettracerlabs.html
-* https://ccnav6.com/
-
 ## Random
 * https://www.vulnhub.com/resources/
 
