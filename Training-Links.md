@@ -55,11 +55,6 @@ Welcome to the training wiki!
 * https://pentesterlab.com/exercises/ 
 * https://1337red.wordpress.com/building-and-attacking-an-active-directory-lab-with-powershell/ 
 
-## How to get started in Infosec:
-* https://gist.github.com/mubix/5737a066c8845d25721ec4bf3139fd31
-* https://breakingintocybersecurity.com/
-* https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
-
 ## Malware Analysis
 * http://www.malware-traffic-analysis.net/ 
 * https://securedorg.github.io/ 
