@@ -1,4 +1,4 @@
-Welcome to the training wiki!
+Welcome to my training wiki!  This is a collection of resources for the beginner/intermediate person looking to get into IT security that I have personally used.
 
 ***
 
