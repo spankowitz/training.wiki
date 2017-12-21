@@ -1,14 +1,17 @@
 Welcome to the training wiki!
 
 ***
-Application Security
+## Application Security
 * https://www.owasp.org/index.php/Main_Page
 
-Attack Life Cycle
+## Attack Life Cycle
 * https://attack.mitre.org/wiki/Main_Page
 * https://www.lockheedmartin.com/us/what-we-do/aerospace-defense/cyber/cyber-kill-chain.html
 
-Capture The Flag (CTF)
+## Books
+* https://www.humblebundle.com/books
+
+## Capture The Flag (CTF)
 * https://ctf365.com/
 * https://ctf.csaw.io/  (decent starter CTF with a variety of challenges)
 * https://ctftime.org/event/list/ 
@@ -17,13 +20,13 @@ Capture The Flag (CTF)
 * https://2017.picoctf.com
 * https://medium.com/techatucla/ctf-ucla-beginners-guide-5192318f82
 
-Coding
+## Coding
 * https://code.org/
 * https://codehs.com/
 * https://codecombat.com/
 * https://www.codecademy.com/
 
-Courses:
+## Courses:
 * https://www.cybrary.it/
 * https://www.udemy.com/ ($10-20 a course on sale)
 * https://www.w3resource.com/sql-exercises/
