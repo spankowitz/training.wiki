@@ -12,6 +12,7 @@ Welcome to the training wiki!
 * https://codehs.com/
 * https://codecombat.com/
 * https://www.codecademy.com/
+* https://services.github.com/on-demand/intro-to-github/
 
 ## Courses:
 * https://www.cybrary.it/
