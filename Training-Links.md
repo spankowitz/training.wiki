@@ -12,13 +12,7 @@ Welcome to the training wiki!
 * https://www.humblebundle.com/books
 
 ## Capture The Flag (CTF)
-* https://ctf365.com/
-* https://ctf.csaw.io/  (decent starter CTF with a variety of challenges)
-* https://ctftime.org/event/list/ 
-* http://captf.com/practice-ctf/
-* https://trailofbits.github.io/ctf/
-* https://2017.picoctf.com
-* https://medium.com/techatucla/ctf-ucla-beginners-guide-5192318f82
+
 
 ## Coding
 * https://code.org/
