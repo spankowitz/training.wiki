@@ -3,6 +3,7 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 ***
 
 ## How to get started in Infosec:
+* Hack4Pancakes: https://tisiphone.net/2015/10/12/starting-an-infosec-career-the-megamix-chapters-1-3/
 * https://gist.github.com/mubix/5737a066c8845d25721ec4bf3139fd31
 * https://breakingintocybersecurity.com/
 * https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
