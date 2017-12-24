@@ -4,15 +4,8 @@ Welcome to the training wiki!
 ## Application Security
 * https://www.owasp.org/index.php/Main_Page
 
-## Attack Life Cycle
-* https://attack.mitre.org/wiki/Main_Page
-* https://www.lockheedmartin.com/us/what-we-do/aerospace-defense/cyber/cyber-kill-chain.html
-
 ## Books
 * https://www.humblebundle.com/books
-
-## Capture The Flag (CTF)
-
 
 ## Coding
 * https://code.org/
@@ -48,11 +41,6 @@ Welcome to the training wiki!
 * https://blog.cobaltstrike.com/2015/06/04/cobalt-strike-penetration-testing-labs-download/ 
 * https://pentesterlab.com/exercises/ 
 * https://1337red.wordpress.com/building-and-attacking-an-active-directory-lab-with-powershell/ 
-
-## Malware Analysis
-* http://www.malware-traffic-analysis.net/ 
-* https://securedorg.github.io/ 
-* https://malshare.com/index.php (register to get samples)
 
 ## Random
 * https://www.vulnhub.com/resources/
