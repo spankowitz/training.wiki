@@ -1,5 +1,6 @@
 ## NMAP
 * https://nmap.org/
+* https://blogs.sans.org/pen-testing/files/2013/10/NmapCheatSheetv1.1.pdf
 
 ## Packet Tracer
 * http://www.packettracernetwork.com/labs/packettracerlabs.html
