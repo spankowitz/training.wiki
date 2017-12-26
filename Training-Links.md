@@ -26,6 +26,7 @@ Welcome to the training wiki!
 ## Cyber Security Frameworks
 * https://www.nist.gov/cybersecurity-framework
 * https://www.cisecurity.org/controls/
+* https://www.cisecurity.org/cybersecurity-tools/
 
 ## Hax Sites 
 * http://www.try2hack.lt/en/ 
