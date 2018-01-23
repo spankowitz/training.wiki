@@ -7,6 +7,7 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 * https://gist.github.com/mubix/5737a066c8845d25721ec4bf3139fd31
 * https://breakingintocybersecurity.com/
 * https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
+* https://www.endgame.com/blog/technical-blog/getting-started-information-security
 
 ***
 
