@@ -55,7 +55,7 @@ Welcome to the training wiki!
 ### SANS Posters
 * SIFT/REMnux: https://digital-forensics.sans.org/media/Poster_SIFT_REMnux_2016_FINAL.pdf
 * NMAP: https://blogs.sans.org/pen-testing/files/2013/10/NmapCheatSheetv1.1.pdf
-*Memory Forensics: https://digital-forensics.sans.org/media/Poster_Memory_Forensics.pdf?utm_medium=Social&utm_source=Twitter&utm_content=January+Twitter+MemoryForensicsPoster_RSR&utm_campaign=DFIR+Poster
+* Memory Forensics: https://digital-forensics.sans.org/media/Poster_Memory_Forensics.pdf?utm_medium=Social&utm_source=Twitter&utm_content=January+Twitter+MemoryForensicsPoster_RSR&utm_campaign=DFIR+Poster
 
 ## Splunk Training
 * http://www.learnsplunk.com/
