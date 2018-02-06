@@ -8,6 +8,7 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 * https://breakingintocybersecurity.com/
 * https://www.sans.edu/cyber-research/security-laboratory/article/get-started-infosec
 * https://www.endgame.com/blog/technical-blog/getting-started-information-security
+* http://ifsec.blogspot.ch/2018/02/so-you-want-to-work-in-security-and-for.html
 
 ***
 
