@@ -15,6 +15,6 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 * [CompTIA](https://github.com/spankowitz/training/wiki/CompTIA)
 * [CTF](https://github.com/spankowitz/training/wiki/CTF)
 * [DFIR](https://github.com/spankowitz/training/wiki/DFIR)
-* [IDS/IPS]()
+* [IDS/IPS](https://github.com/spankowitz/training/wiki/IDS-IPS)
 * [Networking](https://github.com/spankowitz/training/wiki/Networking)
 * [Other](https://github.com/spankowitz/training/wiki/Training-Links)
