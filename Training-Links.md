@@ -11,6 +11,7 @@ Welcome to the training wiki!
 * https://code.org/
 * https://codehs.com/
 * https://codecombat.com/
+* https://www.datacamp.com/home
 * https://www.codecademy.com/
 * https://www.hackerrank.com/
 * https://services.github.com/on-demand/intro-to-github/
