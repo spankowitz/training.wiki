@@ -10,3 +10,4 @@ Digital Forensics and Incident Response
 * http://www.malware-traffic-analysis.net/ 
 * https://securedorg.github.io/ 
 * https://malshare.com/index.php (register to get samples)
+* https://www.slideshare.net/bartblaze/malware-analysis-threat-intelligence-and-reverse-engineering (slideshow)
