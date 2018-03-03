@@ -19,6 +19,9 @@ Welcome to the training wiki!
 
 ## Cloudz
 * https://qwiklabs.com
+* https://azure.microsoft.com/en-us/free/
+* https://aws.amazon.com/free/
+* https://console.cloud.google.com/freetrial
 
 ## Courses:
 * https://www.cybrary.it/
