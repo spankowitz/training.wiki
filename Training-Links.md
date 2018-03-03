@@ -16,6 +16,9 @@ Welcome to the training wiki!
 * https://www.hackerrank.com/
 * https://services.github.com/on-demand/intro-to-github/
 
+## Cloudz
+* https://qwiklabs.com
+
 ## Courses:
 * https://www.cybrary.it/
 * https://www.udemy.com/ ($10-20 a course on sale)
