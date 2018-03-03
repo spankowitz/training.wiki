@@ -14,6 +14,7 @@ Welcome to the training wiki!
 * https://www.datacamp.com/home
 * https://www.codecademy.com/
 * https://www.hackerrank.com/
+* https://codelabs.developers.google.com
 * https://services.github.com/on-demand/intro-to-github/
 
 ## Cloudz
