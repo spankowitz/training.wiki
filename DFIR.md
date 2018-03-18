@@ -6,8 +6,18 @@ Digital Forensics and Incident Response
 * https://attack.mitre.org/wiki/Main_Page
 * https://www.lockheedmartin.com/us/what-we-do/aerospace-defense/cyber/cyber-kill-chain.html
 
+Blacklists:
+* http://www.ipvoid.com/ip-blacklist-check/
+* http://www.urlvoid.com/
+* https://www.virustotal.com/en/#search
+* https://www.virustotal.com/graph
+
 ## Cheat Sheets
 * Volatility cheat sheet - https://digital-forensics.sans.org/media/volatility-memory-forensics-cheat-sheet.pdf?utm_medium=Social&utm_source=Twitter&utm_content=January+Tillb+FOR508+Twitter_RSR&utm_campaign=DFIR+CheatSheet
+
+## Email
+* How to retrienve headers: https://mxtoolbox.com/public/content/emailheaders/
+* Analyze headers: https://mxtoolbox.com/EmailHeaders.aspx
 
 ## Malware Analysis
 * http://www.malware-traffic-analysis.net/ 
