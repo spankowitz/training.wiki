@@ -19,6 +19,12 @@ Blacklists:
 * How to retrienve headers: https://mxtoolbox.com/public/content/emailheaders/
 * Analyze headers: https://mxtoolbox.com/EmailHeaders.aspx
 
+## Forensics
+* NIST Simulated evidence: https://www.cfreds.nist.gov/
+* List of some free software: https://forensiccontrol.com/resources/free-software/
+* Mandiant/FireEye's Redline - https://www.fireeye.com/services/freeware/redline.html
+** All of their free tools: https://www.fireeye.com/services/freeware.html
+
 ## Malware Analysis
 * http://www.malware-traffic-analysis.net/ 
 * https://securedorg.github.io/ 
