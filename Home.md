@@ -17,5 +17,6 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 * [CTF](https://github.com/spankowitz/training/wiki/CTF)
 * [DFIR](https://github.com/spankowitz/training/wiki/DFIR)
 * [IDS/IPS](https://github.com/spankowitz/training/wiki/IDS-IPS)
+* [Linux](https://github.com/spankowitz/training/wiki/Linux)
 * [Networking](https://github.com/spankowitz/training/wiki/Networking)
 * [Other](https://github.com/spankowitz/training/wiki/Training-Links)
