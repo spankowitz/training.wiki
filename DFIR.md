@@ -20,6 +20,7 @@ Blacklists:
 * Analyze headers: https://mxtoolbox.com/EmailHeaders.aspx
 
 ## Forensics
+* Big ass list: https://github.com/cugu/awesome-forensics
 * NIST Simulated evidence: https://www.cfreds.nist.gov/
 * List of some free software: https://forensiccontrol.com/resources/free-software/
 * Mandiant/FireEye's Redline - https://www.fireeye.com/services/freeware/redline.html
