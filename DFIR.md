@@ -23,7 +23,8 @@ Blacklists:
 * NIST Simulated evidence: https://www.cfreds.nist.gov/
 * List of some free software: https://forensiccontrol.com/resources/free-software/
 * Mandiant/FireEye's Redline - https://www.fireeye.com/services/freeware/redline.html
-** All of their free tools: https://www.fireeye.com/services/freeware.html
+* All of Mandiant's free tools: https://www.fireeye.com/services/freeware.html
+* Google's Rekall: http://www.rekall-forensic.com/
 
 ## Malware Analysis
 * http://www.malware-traffic-analysis.net/ 
