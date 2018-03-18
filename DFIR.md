@@ -14,3 +14,8 @@ Digital Forensics and Incident Response
 * https://securedorg.github.io/ 
 * https://malshare.com/index.php (register to get samples)
 * https://www.slideshare.net/bartblaze/malware-analysis-threat-intelligence-and-reverse-engineering (slideshow)
+
+## Password Crackas
+* http://ophcrack.sourceforge.net/
+* http://www.openwall.com/john/
+* Various PWdump tools
