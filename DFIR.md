@@ -10,7 +10,7 @@ Blacklists:
 * http://www.ipvoid.com/ip-blacklist-check/
 * http://www.urlvoid.com/
 * https://www.virustotal.com/en/#search
-* https://www.virustotal.com/graph
+* https://www.talosintelligence.com/
 
 ## Cheat Sheets
 * Volatility cheat sheet - https://digital-forensics.sans.org/media/volatility-memory-forensics-cheat-sheet.pdf?utm_medium=Social&utm_source=Twitter&utm_content=January+Tillb+FOR508+Twitter_RSR&utm_campaign=DFIR+CheatSheet
