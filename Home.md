@@ -19,4 +19,5 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 * [IDS/IPS](https://github.com/spankowitz/training/wiki/IDS-IPS)
 * [Linux](https://github.com/spankowitz/training/wiki/Linux)
 * [Networking](https://github.com/spankowitz/training/wiki/Networking)
+* [Red Team](https://github.com/spankowitz/training/wiki/Red-Team)
 * [Other](https://github.com/spankowitz/training/wiki/Training-Links)
