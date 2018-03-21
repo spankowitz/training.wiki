@@ -16,6 +16,7 @@ Welcome to the training wiki!
 * https://www.hackerrank.com/
 * https://codelabs.developers.google.com
 * https://services.github.com/on-demand/intro-to-github/
+* https://learncs.org/
 
 ## Cloudz
 * https://qwiklabs.com
