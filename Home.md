@@ -20,5 +20,5 @@ Welcome to my training wiki!  This is a collection of resources for the beginner
 * [Linux](https://github.com/spankowitz/training/wiki/Linux)
 * [Networking](https://github.com/spankowitz/training/wiki/Networking)
 * [Red Team](https://github.com/spankowitz/training/wiki/Red-Team)
-* [Security Awareness] (https://github.com/spankowitz/training/wiki/Security-Awareness)
+* [Security Awareness](https://github.com/spankowitz/training/wiki/Security-Awareness)
 * [Other](https://github.com/spankowitz/training/wiki/Training-Links)
